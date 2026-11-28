@@ -10,6 +10,8 @@ This is tested on the 12th generation Poweredge servers, Dell PowerEdge R#20,T#2
 
 This is a remake from: https://pastebin.com/LQ8C7pgs
 
+If you run into any issues please check the [Issues](https://github.com/tnweaver/Dell-iDRAC-7-Enterprise-Steps/issues) to see if its already been solved or if you need to create a new issue.
+
 ## Step 1
 Download "OMSA71-CentOS6-x86_64-LiveDVD.iso". It must be this older version, newer versions replaced a tool we want with a dumbed down version. I have Provided a link to download it but you can also just google for it too as no files larger than 25mb can be uploaded to github.
 
