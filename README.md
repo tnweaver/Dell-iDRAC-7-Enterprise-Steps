@@ -15,6 +15,8 @@ If you run into any issues please check the [Issues](https://github.com/tnweaver
 ## Step 1
 Download "OMSA71-CentOS6-x86_64-LiveDVD.iso". It must be this older version, newer versions replaced a tool we want with a dumbed down version. I have Provided a link to download it but you can also just google for it too as no files larger than 25mb can be uploaded to github.
 
+There has been issues in the past with the iso not working on some machines causing issues/kernel panic please look at [Issues](https://github.com/tnweaver/Dell-iDRAC-7-Enterprise-Steps/issues) for resolution
+
 
 ### This first link Takes a long time
 https://web.archive.org/web/20180106065924/http://linux.dell.com/files/openmanage-contributions/omsa-71-live/OMSA71-CentOS6-x86_64-LiveDVD.iso
